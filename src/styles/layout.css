@@ -1,0 +1,27 @@
+/* Page containers */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.container-sm {
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 0 16px;
+}
+
+/* Page titles */
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #111827;
+}
+
+/* Empty state */
+.empty-state {
+  color: #6b7280;
+  text-align: center;
+  margin-top: 40px;
+}

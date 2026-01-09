@@ -1,0 +1,79 @@
+/* =========================
+   USER CARD
+========================= */
+
+.user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-email {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.user-role {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.user-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Ban button */
+.btn-ban {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid #fca5a5;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-ban:hover {
+  background-color: #fecaca;
+  transform: translateY(-1px);
+}
+
+/* Unban button */
+.btn-unban {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid #86efac;
+  background-color: #dcfce7;
+  color: #15803d;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-unban:hover {
+  background-color: #bbf7d0;
+  transform: translateY(-1px);
+}
+
+/* Disable admin actions */
+.btn-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

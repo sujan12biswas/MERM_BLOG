@@ -1,0 +1,41 @@
+/* =====================
+   Home Page
+   ===================== */
+.post-card {
+  margin-bottom: 16px;
+}
+
+.post-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.post-content {
+  margin-top: 8px;
+  color: #374151;
+}
+
+/* =====================
+   Login Page
+   ===================== */
+.login-card {
+  margin-top: 60px;
+}
+
+.login-actions {
+  margin-top: 16px;
+  text-align: center;
+}
+
+
+.input-group {
+  margin-bottom: 12px;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
